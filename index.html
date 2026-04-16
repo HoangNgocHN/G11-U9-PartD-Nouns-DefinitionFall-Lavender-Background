@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Fall - Unit 9: Social Issues</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Start Screen -->
+  <div class="overlay active" id="startScreen">
+    <div class="overlay-card">
+      <h2>Word Fall</h2>
+      <p class="subtitle">
+        A definition is falling down. Pick the correct word before it hits the bottom!
+        Speed increases as you progress.
+      </p>
+      <button class="overlay-btn" id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <!-- End Screen -->
+  <div class="overlay" id="endScreen">
+    <div class="overlay-card">
+      <h2 id="endTitle">Well Done!</h2>
+      <p class="subtitle" id="endSubtitle">You caught all the words!</p>
+      <div class="stats-row">
+        <div class="stat-block">
+          <span class="big-num" id="finalScore">0</span>
+          <span class="stat-desc">Caught</span>
+        </div>
+        <div class="stat-block">
+          <span class="big-num" id="finalMissed">0</span>
+          <span class="stat-desc">Missed</span>
+        </div>
+        <div class="stat-block">
+          <span class="big-num" id="finalTime">0:00</span>
+          <span class="stat-desc">Time</span>
+        </div>
+      </div>
+      <button class="overlay-btn" id="replayBtn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Title -->
+  <div class="title-bar">
+    <span class="title-unit">Unit 9</span>
+    <span class="title-divider"></span>
+    <span class="title-topic">Social Issues</span>
+  </div>
+  <div class="title-sub">
+    <span>Paragraph D</span>
+    <span class="title-dot"></span>
+    <span>Nouns</span>
+    <span class="title-dot"></span>
+    <span>Word Fall</span>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="stat">
+      <span class="stat-label">Caught</span>
+      <span class="stat-value" id="scoreDisplay">0/16</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Missed</span>
+      <span class="stat-value" id="missedDisplay">0</span>
+    </div>
+    <div class="stat speed-control" id="speedControl">
+      <span class="stat-label">Speed</span>
+      <div class="speed-toggle">
+        <button class="speed-btn active" data-speed="1">Slow</button>
+        <button class="speed-btn" data-speed="2">Normal</button>
+        <button class="speed-btn" data-speed="3">Fast</button>
+      </div>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Time</span>
+      <span class="stat-value" id="timerDisplay">0:00</span>
+    </div>
+  </div>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Fall Zone -->
+  <div class="fall-zone" id="fallZone">
+    <span class="speed-badge" id="speedBadge">SPEED 1x</span>
+    <div class="falling-word" id="fallingWord"></div>
+  </div>
+
+  <!-- Word Choices -->
+  <div class="choices-bar" id="choicesBar"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Audio -->
+  <audio id="audioPlayer" preload="auto"></audio>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
